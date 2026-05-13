@@ -1,3 +1,11 @@
 .config/nvim/undodir/*
 .config/nvim/plugin/packer_compiled.lua
 .config/nvim/lazy-lock.json
+
+# Hyprland auto-generated
+.config/hypr/monitors.conf
+.config/hypr/hyprland.conf
+
+# Waybar - omarchy managed lock file
+.config/waybar/.omarchy-checksum
+*.bak.*
